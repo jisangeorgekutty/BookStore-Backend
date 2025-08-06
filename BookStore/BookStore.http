@@ -1,0 +1,25 @@
+@BookStore_HostAddress = http://localhost:5209
+@rootURL= http://localhost:5209
+
+GET {{BookStore_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
+
+GET {{rootURL}}/api/books
+Accept: application/json
+
+###
+GET {{rootURL}}/api/books/2
+Accept: application/json
+
+###
+POST {{rootURL}}/api/books
+Content-Type: application/json
+
+{
+    "id":7,
+    "title": "New Book Title",
+    "author": "New Author",
+    "yearPublished": "2023-10-01"
+}
